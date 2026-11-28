@@ -146,12 +146,12 @@
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
-    <Import Project="..\packages\zyc.fftw.native.3.3.11\build\native\zyc.fftw.native.targets" Condition="Exists('..\packages\zyc.fftw.native.3.3.11\build\native\zyc.fftw.native.targets')" />
+    <Import Project="..\packages\zyc.fftw.native.3.3.11.1\build\native\zyc.fftw.native.targets" Condition="Exists('..\packages\zyc.fftw.native.3.3.11.1\build\native\zyc.fftw.native.targets')" />
   </ImportGroup>
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
     <PropertyGroup>
       <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
     </PropertyGroup>
-    <Error Condition="!Exists('..\packages\zyc.fftw.native.3.3.11\build\native\zyc.fftw.native.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\zyc.fftw.native.3.3.11\build\native\zyc.fftw.native.targets'))" />
+    <Error Condition="!Exists('..\packages\zyc.fftw.native.3.3.11.1\build\native\zyc.fftw.native.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\zyc.fftw.native.3.3.11.1\build\native\zyc.fftw.native.targets'))" />
   </Target>
 </Project>
